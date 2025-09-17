@@ -1,0 +1,2 @@
+I am a CSE student skilled in Python, Java, SQL, and Machine Learning.
+Worked on projects involving AI, data analysis, and web development.
